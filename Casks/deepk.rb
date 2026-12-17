@@ -1,10 +1,10 @@
 cask "deepk" do
-  version "0.6.1"
-  sha256 "1cb1c344f8c1725fea7e8cce09467e4cf21e220bab3b8321cdbb2f3270cf8096"
+  version "0.7.0"
+  sha256 "a4d728da7f4f1578c4a821d3181eb9e7971b271126e04e8a78bb6ec14133ae89"
 
-  url "https://github.com/Geuni620/deepK/releases/download/v#{version}/deepK-distribution-#{version}-arm64-98a61ae0bfde.zip"
+  url "https://github.com/Geuni620/deepK/releases/download/v#{version}/deepK-distribution-#{version}-arm64-35dfbb840778.zip"
   name "deepK"
-  desc "Menu bar translator for Korean, English, Japanese and Chinese"
+  desc "Menu bar translator for Korean, English, Japanese, Chinese and Spanish"
   homepage "https://github.com/Geuni620/deepK"
 
   depends_on arch: :arm64
@@ -18,8 +18,9 @@ cask "deepk" do
     Allow Input Monitoring for double-copy translation, and Accessibility
     if you want to insert a translation back into the original app.
 
-    Version 0.6.1 fixes an in-app auto-update relaunch deadlock and keeps
-    Gemini translation via Antigravity CLI (agy). Image translation remains Korean-English.
+    Version 0.7.0 adds Spanish (Español) as a source and target language for text translation,
+    while keeping Gemini translation via Antigravity CLI (agy) and in-app auto-updates.
+    Image translation remains Korean-English.
 
     Third-party notices:
       https://github.com/Geuni620/deepK/blob/main/THIRD-PARTY-NOTICES.txt
